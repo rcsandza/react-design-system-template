@@ -1,0 +1,28 @@
+Design System Template v1.0
+Created: 2026-01-12
+
+This folder contains a complete, portable design system for React applications.
+
+Contents:
+- 46 UI components (Radix UI + custom styling)
+- 2 utility functions
+- Tailwind CSS v4 configuration
+- Custom CSS variables for theming
+- Light/Dark mode support
+- Plus Jakarta Sans font
+
+Usage:
+1. Copy this entire folder to your React project root
+2. Open Claude Code in your project
+3. Paste the prompt from QUICK_START.md
+4. Claude Code will integrate everything and clean up
+
+Files:
+- README.md: Full documentation and Claude Code prompt
+- QUICK_START.md: Quick reference for getting started
+- COMPONENTS_LIST.md: Complete list of all 48 components
+- dependencies.json: NPM packages to install
+- index.css: Main CSS file with Tailwind v4 + theming
+- components/ui/: All 48 component files
+
+Keep this folder as a template. Reuse it for any new React project!
